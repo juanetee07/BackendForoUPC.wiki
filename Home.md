@@ -15,3 +15,32 @@ DevTools | Incluido
 <h2>Integrantes</h2><ul><li><p>Mayra Moyano</p></li><li><p>Juan Larcher</p></li><li><p>Tiago Nicolitsis</p></li></ul><h2>Repositorio Principal</h2><p><a href="https://github.com/juanetee07/SistemaDeGestionYValidacion">https://github.com/juanetee07/SistemaDeGestionYValidacion</a></p><h2>Estado del Proyecto</h2><p>Proyecto actualmente en desarrollo bajo metodología colaborativa utilizando Git Flow.</p></body></html><!--EndFragment-->
 </body>
 </html>
+
+Toda la documentación, código fuente y material relacionado con el proyecto se encuentra distribuido en los siguientes recursos:
+
+### Repositorio Principal de Documentación
+
+Contiene la documentación general del proyecto, incluyendo análisis, requisitos, diagramas, casos de uso, reglas de negocio y documentación funcional.
+
+https://github.com/juanetee07/SistemaDeGestionYValidacion
+
+### Documentación del Proyecto
+
+Espacio colaborativo donde se almacenan entregables, diagramas, documentación de análisis, planificación y material de apoyo del desarrollo.
+
+https://drive.google.com/drive/folders/1yVQ3Deye0pFSO-RJy3KsgJKkcko_ohHu?usp=drive_link
+
+### Frontend
+
+Aplicación cliente desarrollada con React encargada de la interfaz de usuario y experiencia de navegación dentro del sistema.
+
+https://github.com/MayraMoy/Frontend_Informate_UPC
+
+### Backend
+
+API REST desarrollada con Java 17, Spring Boot y MySQL, responsable de la lógica de negocio, seguridad, persistencia y gestión de la información institucional.
+
+https://github.com/juanetee07/BackendForoUPC
+
+---
+
